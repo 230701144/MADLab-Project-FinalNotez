@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Pastel Palette -->
+    <color name="pastel_blue">#AEC6CF</color>
+    <color name="pastel_green">#77DD77</color>
+    <color name="pastel_pink">#FFD1DC</color>
+    <color name="pastel_purple">#B39EB5</color>
+    <color name="pastel_yellow">#FDFD96</color>
+    <color name="pastel_orange">#FFB347</color>
+
+    <!-- UI Colors -->
+    <color name="primary">#6200EE</color>
+    <color name="primaryVariant">#3700B3</color>
+    <color name="secondary">#03DAC6</color>
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="onSecondary">#000000</color>
+    <color name="onBackground">#121212</color>
+    <color name="onSurface">#121212</color>
+
+    <color name="gray_light">#E0E0E0</color>
+    <color name="gray_dark">#757575</color>
+</resources>

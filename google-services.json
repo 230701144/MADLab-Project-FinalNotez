@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "569057092168",
+    "project_id": "finalnotez",
+    "storage_bucket": "finalnotez.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569057092168:android:4fd2e645d060ebaae9ee7d",
+        "android_client_info": {
+          "package_name": "com.Kashif.FinalNotez"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwwFYjhf_R_uyTr0mzJOs0Qh2C8ztdkNA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
